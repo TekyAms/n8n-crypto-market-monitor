@@ -1,4 +1,4 @@
-# 🚀 Crypto Market Automation with n8n
+# Crypto Market Automation with n8n
 
 ## 📌 Description
 
